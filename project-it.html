@@ -1,0 +1,278 @@
+<html>
+    <head>
+        <title>IT Topics</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body 
+        {
+            margin: 0;
+            font-family: 'Segoe UI';
+            background: #e7e9eb;
+            color: #1e1e1e;
+        }
+
+        .name 
+        {
+            text-align: center;
+            padding: 25px;
+            background: linear-gradient(90deg, #8d418de1, #4e2d44e0);
+            color: rgb(255, 255, 255);
+            border-bottom: 3px solid #ffffffeb;
+            border-radius: 0 0 15px 15px;
+        }
+
+        .name h1 
+        {
+            margin: 0;
+            font-size: 32px;
+        }
+
+        .name h2 
+        {
+            margin: 5px;
+            font-weight: 400;
+            font-size: 16px;
+        }
+
+        .name:hover
+        {
+            color: cornsilk;
+            text-shadow: 2px 2px 2px rgb(58, 2, 53);
+        }
+
+        .section 
+        {
+            text-align: center;
+            margin: 30px;
+            font-size: 26px;
+            color: #47035ce8;
+            letter-spacing: 1px;
+            text-shadow: 1px 1px 1px #778b92;
+        }
+
+        .main 
+        {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            padding: 20px;
+        }   
+
+        .img1 ,.img2
+        {
+            height: 30px;
+            width: 30px;
+            margin: 0px;
+        }
+
+        .topic 
+        {
+            width: 260px;
+            padding: 20px;
+            border-radius: 15px;
+            background: #ffffff;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+            border-bottom: 4px solid #66456ee0;
+        }
+
+        .topic:hover 
+        {
+            transform: translateY(-6px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+        }
+
+        .topic h3 
+        {
+            margin-top: 0;
+            color: #3b0352d3;
+            text-align: center;
+        }
+
+        .topic hr 
+        {
+            border: none;
+            height: 1px;
+            background: #80377c;
+            margin: 10px 0;
+        }
+
+        .title 
+        {
+            font-weight: bold;
+            color: #4c034ee8;
+            padding-top: 5px;
+        }
+
+        .topic p 
+        {
+            padding-top: 5px;
+            margin: 5px;
+            font-size: 14px;
+        }
+
+        .button
+        {
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        button 
+        {
+            padding: 12px 30px;
+            font-size: 18px;
+            border: none;
+            border-radius: 30px;
+            background: linear-gradient(90deg, #3b0f3f, #60285d);
+            color: white;
+            cursor: pointer;
+            transition:0.3s;
+        }
+
+        button:hover 
+        {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(78, 59, 74, 0.6);
+        }
+
+        
+        /* Tablet */
+        @media (max-width: 900px)
+        {
+            .main
+            {
+                display: grid;
+                grid-template-columns: repeat(2,1fr);
+                margin: auto;
+            }
+
+            .topic{ width: 80%;  }
+            .name h1  { font-size: 26px;  }
+            .section  {  font-size: 22px;  }
+        }
+
+        @media (max-width: 600px)
+        {
+            .main
+            {
+                display: grid;
+                grid-template-columns: repeat(2,1fr);
+                margin: auto;
+            }
+
+            .topic { width: 80%; }
+            .name h1 { font-size: 23px; }
+            .name h2  { font-size: 12px;   }
+            .section {  font-size: 15px; }
+            .topic h3 {  font-size: 17px; }
+            .topic p {  font-size: 12px;  }
+            
+            button
+            {
+                width: 50%;
+                font-size: 16px;
+            }
+
+            .img1 { float: left;  }
+            .img2  {  float: right; }
+            .section  { line-break: strict; }
+        
+            .section 
+            {
+                display: flex;
+                align-items: center;        
+                justify-content: space-between;
+            }
+
+            .text 
+            {
+                flex: 1;
+                text-align: center;
+                padding: 0 10px;
+                word-break: break-word;
+            }
+
+            .img 
+            {
+                width: 30px;
+                height: 30px;
+                
+            }
+        }
+
+    </style>
+
+    </head>
+
+    <body>
+
+        <div class="name">
+            <h1>Government Polytechnic, Solapur</h1>
+            <h2>Akkalkot Rd, Shanti Chowk, Solapur</h2>
+        </div>
+
+
+        <h2 class="section">
+            <img src="https://cdn-icons-png.flaticon.com/128/81/81836.png" class="img1"> 
+                <span class="text"> Information Technology Department </span> 
+            <img src="https://cdn-icons-png.flaticon.com/128/81/81836.png" class="img2">
+        </h2>
+
+        <div class="main">
+
+            <div class="topic">
+                <h3>IT Quiz Blitz</h3>
+                <hr>
+                <p class="title">Topics --</p>
+                <br>
+                <p>Internet & Networking</p>
+                <p>Programming & Coding</p>
+                <p>Cyber Security</p>
+                <p>Emerging Technologies</p>
+            </div>
+
+            <div class="topic">
+                <h3>Rapid Fire</h3>
+                <hr>
+                <p class="title">Topics --</p>
+                <br>
+                <p>Networking Basics</p>
+                <p>Modern IT & Trends</p>
+                <p>Logical & Technical Aptitude</p>
+                <p>Database Basics</p>
+            </div>
+
+            <div class="topic">
+                <h3>App guess</h3>
+                <hr>
+                <p class="title">Topics --</p>
+                <br>
+                <p>Logo Identification</p>
+                <p>Partial Hidden Logo</p>
+                <p>App by Features</p>
+                <p>App by Tagline</p>
+            </div>
+
+            <div class="topic">
+                <h3>Digital Puzzle</h3>
+                <hr>
+                <p class="title">Topics --</p>
+                <br>
+                <p>Word Scramble</p>
+                <p>Logical Puzzle</p>
+                <p>Binary & Number Puzzle</p>
+                <p>Tech Connections</p>
+            </div>
+
+        </div>
+
+        <div class="button">
+            <a href="project-register.html">
+                <button>Register Now</button>
+            </a>
+        </div>
+
+    </body>
+
+</html>
